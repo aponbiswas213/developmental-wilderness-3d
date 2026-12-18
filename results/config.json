@@ -1,0 +1,59 @@
+{
+  "conditions": {
+    "full": {
+      "curiosity": true,
+      "lineage": true,
+      "single_drive": false
+    },
+    "no_curiosity": {
+      "curiosity": false,
+      "lineage": true,
+      "single_drive": false
+    },
+    "no_lineage": {
+      "curiosity": true,
+      "lineage": false,
+      "single_drive": false
+    },
+    "single_drive": {
+      "curiosity": true,
+      "lineage": true,
+      "single_drive": true
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_steps_per_run": 122880,
+  "eval_world_seeds": [
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519
+  ],
+  "climate": "dhaka",
+  "algorithm": "PPO (NumPy implementation), gamma=0.995, lambda=0.95, lr=7e-4 decaying, entropy=0.02 decaying, 8 envs, rollout=256, epochs=4, minibatch=512, hidden=128x128",
+  "observation": "44-dim egocentric: 5 drives, heading, slope, weather (3), 16-ray semantic lidar (32), age",
+  "actions": 8,
+  "weather_source": "Open-Meteo real hourly data, Dhaka snapshot fetched 2026-12-19"
+}
